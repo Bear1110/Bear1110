@@ -4,7 +4,9 @@
 - 🌱 I’m currently learning everything ?!
 - 👯 I’m looking to jobs which help everyone or make world better.
 <!-- - ⚡ Fun fact: ... -->
-- 🏆 Publication has been accepted by ICSE 2020. [GeekyNote: A Technical Documentation Tool with Coverage, Backtracking, Traces, and Couplings](https://www.youtube.com/watch?v=8vvNkmbIVbw)
+- 🏆 Publication has been accepted by ICSE 2020.
+
+[GeekyNote: A Technical Documentation Tool with Coverage, Backtracking, Traces, and Couplings](https://www.youtube.com/watch?v=8vvNkmbIVbw)
 
 ### Connect with me:
 
@@ -29,3 +31,4 @@
 <img align="left" alt="Git" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png" />
 
 [medium]: https://medium.com/@Bear_
+
