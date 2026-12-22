@@ -16,5 +16,5 @@ jobs:
       - uses: actions/checkout@v4
       - uses: gautamkrishnar/blog-post-workflow@v1
         with:
-          feed_list: "https://medium.com/feed/@Bear_"
+          feed_list: "https://bear-1111.medium.com/feed"
           max_post_count: 3
