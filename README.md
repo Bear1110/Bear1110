@@ -30,8 +30,9 @@ I like turning fuzzy ideas into production systems, and then measuring them unti
 **Writing**
 
 <!-- BLOG-POST-LIST:START -->
-- [什麼是 CI / CD ?](https://bear-1111.medium.com/%E4%BB%80%E9%BA%BC%E6%98%AF-ci-cd-72bd5ae571f1)
-- [2020新鮮人面試15間心得](https://bear-1111.medium.com/2020%E6%96%B0%E9%AE%AE%E4%BA%BA%E9%9D%A2%E8%A9%A615%E9%96%93%E5%BF%83%E5%BE%97-c7ec5154c2df)
+- [System design: TinyURL + PasteBin](https://bear-1111.medium.com/system-design-tinyurl-pastebin-4006b5a65f33?source=rss-595cbb624864------2)
+- [Redis ACID 特性討論](https://bear-1111.medium.com/redis-acid-%E7%89%B9%E6%80%A7%E8%A8%8E%E8%AB%96-566c7f7bcba1?source=rss-595cbb624864------2)
+- [Actor Pattern](https://bear-1111.medium.com/actor-pattern-7cddcccb241b?source=rss-595cbb624864------2)
 <!-- BLOG-POST-LIST:END -->
 
 **Find me**
